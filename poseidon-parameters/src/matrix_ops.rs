@@ -142,6 +142,7 @@ pub trait SquareMatrixOperations<F> {
 mod tests {
     use super::*;
     use ark_ed_on_bls12_377::Fq;
+    use ark_ff::vec;
 
     #[test]
     fn poly_evaluate() {
